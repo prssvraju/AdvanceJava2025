@@ -7,9 +7,7 @@ class DatabaseConnectionBatch
         String username = "system"; // Replace with your username
         String password = "system"; // Replace with your password
         Connection connection = null;
-
         try {
-
             connection = DriverManager.getConnection(jdbcUrl, username, password);
             Statement statement = connection.createStatement();
 
@@ -25,7 +23,7 @@ class DatabaseConnectionBatch
 
             int result[] = statement.executeBatch();
             connection.commit();
-
+̣ṁ
             for(int i=0;i<result.length;i++)
             {
                 System.out.println("Status of "+i+"is"+result[i]);
@@ -43,5 +41,4 @@ class DatabaseConnectionBatch
             e.printStackTrace();
         }
     }
-
 }

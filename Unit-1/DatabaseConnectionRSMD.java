@@ -6,7 +6,6 @@ class DatabaseConnectionRSMD
         String jdbcUrl = "jdbc:oracle:thin:@//localhost:1521/xe"; // Replace with your database details
         String username = "system"; // Replace with your username
         String password = "system"; // Replace with your password
-
         try {
 
             Connection connection = DriverManager.getConnection(jdbcUrl, username, password);
@@ -22,5 +21,4 @@ class DatabaseConnectionRSMD
             e.printStackTrace();
         }
     }
-
 }
