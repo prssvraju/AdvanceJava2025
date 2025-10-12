@@ -3,7 +3,7 @@
 <%@ taglib uri="http://java.sun.com/jsp/jstl/sql" prefix="sql" %>
 <html>
     <body>
-        <h1>JSTL XML Example</h1>
+        <h1>JSTL Database Example</h1>
         <sql:setDataSource var="myDS" driver="oracle.jdbc.OracleDriver"
             url="jdbc:oracle:thin:@//localhost:1521/xe"
             user="system" password="system"/>
