@@ -1,0 +1,10 @@
+<taglib>
+	 <tlib-version>1.0</tlib-version>
+	 <jsp-version>2.0</jsp-version>
+	 <short-name>it</short-name>
+	 <tag>
+		 <name>it</name>
+		 <tag-class>com.srkr.IT</tag-class>
+		 <body-content>empty</body-content>
+	 </tag>
+</taglib>

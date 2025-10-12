@@ -1,0 +1,18 @@
+<web-app>
+    <servlet>
+        <servlet-name>InsertServlet</servlet-name>
+        <servlet-class>InsertServlet</servlet-class>
+    </servlet>  
+    <servlet-mapping>
+        <servlet-name>InsertServlet</servlet-name>
+        <url-pattern>/insert</url-pattern>      
+    </servlet-mapping>
+    <servlet>
+        <servlet-name>DisplayDataServlet</servlet-name>
+        <servlet-class>DisplayDataServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DisplayDataServlet</servlet-name>
+        <url-pattern>/displayData</url-pattern>
+    </servlet-mapping>
+</web-app>

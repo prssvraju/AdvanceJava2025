@@ -1,0 +1,28 @@
+<web-app>
+    <servlet>
+        <servlet-name>ss</servlet-name>
+        <servlet-class>SampleServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ss</servlet-name>
+        <url-pattern>/first</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>lf</servlet-name>
+        <servlet-class>MyServletLF</servlet-class>
+        <init-param>
+           <param-name>name</param-name>
+            <param-value>Siva</param-value>
+        </init-param>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>lf</servlet-name>
+        <url-pattern>/lf</url-pattern>
+
+    </servlet-mapping>
+    <context-param>
+        <param-name>name</param-name>
+        <param-value>Raghu</param-value>
+    </context-param>
+</web-app>
